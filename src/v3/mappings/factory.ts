@@ -86,7 +86,7 @@ export function handlePoolCreated(event: PoolCreated): void {
     const decimals = fetchTokenDecimals(event.params.token1)
     // bail if we couldn't figure out the decimals
     if (decimals === null) {
-      log.debug('mybug the decimal on token 0 was null', [])
+      log.debug('mybug the decimal on token 1 was null', [])
       return
     }
     token1.decimals = decimals
