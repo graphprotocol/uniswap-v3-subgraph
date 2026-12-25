@@ -177,7 +177,7 @@ export function updateTokenHourData(token: Token, event: ethereum.Event): TokenH
 export function updateTokenMinuteData(token: Token, event: ethereum.Event): TokenMinuteData {
   const bundle = Bundle.load('1')!
   const timestamp = event.block.timestamp.toI32()
-  const minuteIndex = timestamp / 60 // get unique hour within unix history
+  const minuteIndex = timestamp / 60 // get unique minute within unix history
   const minuteStartUnix = minuteIndex * 60 // want the rounded effect
   const tokenMinuteID = token.id.toHexString().concat('-').concat(minuteIndex.toString())
   let tokenMinuteData = TokenMinuteData.load(tokenMinuteID)
